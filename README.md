@@ -1,4 +1,4 @@
-# Hi there, I'm David Gjeka 👋
+# Hi there, I'm David 👋
 
 Junior Data Scientist and Computer Science student, passionate about architecting and implementing **Generative AI solutions** and scalable **Azure cloud systems**.
 
